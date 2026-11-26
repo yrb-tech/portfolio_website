@@ -2,395 +2,189 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Yuv Raj Bhattarai — Business Analyst</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e1240" />
+  <title>Yuv Raj Bhattarai | Business Analyst</title>
+  <meta name="description" content="Yuv Raj Bhattarai — Business Analyst working across hospitality ERP, CRM and loyalty, and OTA platforms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 </head>
 <body>
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Home"><span class="logo-node"></span>YRB</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+    <nav class="links" id="links" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#approach">Approach</a>
+      <a href="#journey">Journey</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="btn btn-solid btn-sm">Contact</a>
+    </nav>
+  </header>
 
-  <!-- CURSOR -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-trail" id="cursorTrail"></div>
-
-  <!-- NAV -->
-  <nav id="navbar">
-    <div class="nav-logo">YRB</div>
-    <ul class="nav-links">
-      <li><a href="#about" data-text="About">About</a></li>
-      <li><a href="#experience" data-text="Experience">Experience</a></li>
-      <li><a href="#skills" data-text="Skills">Skills</a></li>
-      <li><a href="#projects" data-text="Projects">Projects</a></li>
-      <li><a href="#contact" data-text="Contact">Contact</a></li>
-    </ul>
-    <button class="nav-burger" id="burger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-
-  <!-- MOBILE MENU -->
-  <div class="mobile-menu" id="mobileMenu">
-    <ul>
-      <li><a href="#about" class="mob-link">About</a></li>
-      <li><a href="#experience" class="mob-link">Experience</a></li>
-      <li><a href="#skills" class="mob-link">Skills</a></li>
-      <li><a href="#projects" class="mob-link">Projects</a></li>
-      <li><a href="#contact" class="mob-link">Contact</a></li>
-    </ul>
-  </div>
-
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-bg-grid"></div>
-    <div class="hero-noise"></div>
-    <div class="hero-content">
-      <div class="hero-eyebrow">
-        <span class="dot"></span>
-        <span>Available for opportunities</span>
-      </div>
-      <h1 class="hero-name">
-        <span class="hero-first" data-text="Yuv Raj">Yuv Raj</span>
-        <span class="hero-last" data-text="Bhattarai">Bhattarai</span>
-      </h1>
-      <p class="hero-title">Business Analyst</p>
-      <p class="hero-desc">
-        Translating business complexity into scalable solutions.<br/>
-        Finance · Healthcare · Hospitality · SaaS
-      </p>
-      <div class="hero-cta">
-        <a href="#experience" class="btn-primary">View My Work</a>
-        <a href="#contact" class="btn-ghost">Get in Touch</a>
-      </div>
-    </div>
-    <div class="hero-scroll-hint">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-    <div class="hero-deco">
-      <div class="deco-ring ring-1"></div>
-      <div class="deco-ring ring-2"></div>
-      <div class="deco-ring ring-3"></div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about section-pad" id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">01 — About</span>
-        <h2 class="section-title">Who I Am</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I'm a Business Analyst with hands-on experience in requirements analysis, system design, database planning, and UAT. I enjoy bridging the gap between what stakeholders envision and what development teams can build — turning ambiguous needs into precise, actionable documentation.
-          </p>
-          <p>
-            Currently working at <strong>Ageis Software Pvt Ltd</strong>, where I support OTA (Online Travel Agency) product development through Agile delivery cycles, stakeholder coordination, and scalable system design.
-          </p>
-          <div class="about-interests">
-            <span class="interest-tag">📊 Data Analysis</span>
-            <span class="interest-tag">🎸 Guitar</span>
-            <span class="interest-tag">📈 Stock Market</span>
-            <span class="interest-tag">🏏 Cricket</span>
-            <span class="interest-tag">✏️ Drawing & Editing</span>
-          </div>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="kicker">Yuv Raj Bhattarai · Associate Business Analyst</p>
+        <h1 id="hero-title">Business requirements, made buildable.</h1>
+        <p class="sub">I analyse business needs and translate them into clear workflows, functional requirements and product experiences. My work spans hospitality ERP/HMS, CRM and Loyalty, and OTA platforms at Aegis Software, Nepal.</p>
+        <div class="actions">
+          <a href="#work" class="btn btn-solid">Explore my work</a>
+          <a href="#contact" class="btn btn-line">Contact me</a>
         </div>
-        <div class="about-info-cards">
-          <div class="info-card">
-            <span class="info-icon">📍</span>
-            <div>
-              <p class="info-label">Location</p>
-              <p class="info-value">Balkot-02, Bhaktapur, Nepal</p>
-            </div>
-          </div>
-          <div class="info-card">
-            <span class="info-icon">🎓</span>
-            <div>
-              <p class="info-label">Education</p>
-              <p class="info-value">BSc (Hons) Computing<br/><small>London Metropolitan University</small></p>
-            </div>
-          </div>
-          <div class="info-card">
-            <span class="info-icon">💼</span>
-            <div>
-              <p class="info-label">Experience</p>
-              <p class="info-value">1+ Year in Business Analysis</p>
-            </div>
-          </div>
-          <div class="info-card">
-            <span class="info-icon">🎯</span>
-            <div>
-              <p class="info-label">Focus Areas</p>
-              <p class="info-value">Finance · Healthcare · SaaS · Hospitality</p>
-            </div>
-          </div>
+        <div class="hero-note" aria-label="Areas of experience">
+          <span><i class="g circle"></i> Business analysis</span>
+          <span><i class="g box"></i> Systems &amp; integrations</span>
+          <span><i class="g dia"></i> UI/UX thinking</span>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EXPERIENCE -->
-  <section class="experience section-pad dark-section" id="experience">
-    <div class="container">
-      <div class="section-header light">
-        <span class="section-tag">02 — Experience</span>
-        <h2 class="section-title">Career Journey</h2>
+    <section class="section" id="focus">
+      <div class="wrap">
+        <h2 class="h"><span class="g circle"></span>What I do</h2>
+        <p class="section-lead">I work between business users, product/design and engineering teams, keeping the problem, system behaviour and implementation aligned.</p>
+        <div class="grid4">
+          <div class="tile"><span class="g box"></span><h3>Requirements</h3><p>Break down business needs into feature scope, functional requirements, user stories and business rules.</p></div>
+          <div class="tile"><span class="g dia"></span><h3>Workflows &amp; Data</h3><p>Map user journeys, process logic, validations, database structures and system dependencies.</p></div>
+          <div class="tile"><span class="g box"></span><h3>UI/UX Support</h3><p>Use Figma to explore page layouts, wireframes and interface behaviour around real workflows.</p></div>
+          <div class="tile"><span class="g circle"></span><h3>Integration &amp; Testing</h3><p>Document APIs and Kafka-based flows, validate requests and support functional testing and UAT.</p></div>
+        </div>
       </div>
-      <div class="timeline">
+    </section>
 
-        <div class="timeline-item" data-index="0">
-          <div class="timeline-marker">
-            <div class="marker-dot"></div>
-            <div class="marker-line"></div>
-          </div>
-          <div class="timeline-card">
-            <div class="card-header">
-              <div>
-                <h3>Associate Business Analyst</h3>
-                <p class="company">Ageis Software Pvt Ltd · Lalitpur</p>
-              </div>
-              <span class="timeline-date">Dec 2025 – Present</span>
-            </div>
-            <ul class="card-points">
-              <li>Conducted market and competitor research to support travel feature planning and scope definition.</li>
-              <li>Gathered and analyzed business requirements from stakeholders; translated into functional specifications and user stories.</li>
-              <li>Designed and documented system workflows and database structures for scalable OTA operations.</li>
-              <li>Coordinated with designers, developers, QA, and stakeholders for accurate implementation.</li>
-              <li>Supported sprint planning, backlog prioritization, sprint reviews, and release planning within Agile delivery.</li>
+    <section class="section tint" id="work">
+      <div class="wrap">
+        <h2 class="h"><span class="g box"></span>Selected Work</h2>
+        <p class="section-lead">A cross-section of the platforms and product areas I have contributed to, from setup and transaction workflows to integrations and reporting.</p>
+        <div class="grid3">
+          <article class="card">
+            <h3>Sapphire Trip OTA</h3>
+            <p class="card-intro">A travel platform developed from the ground up, serving Admin, Agent and Guest-facing portals.</p>
+            <span class="card-label">Areas analysed</span>
+            <ul class="detail-list">
+              <li>Property onboarding, verification and configuration</li>
+              <li>Search, availability, room rates and booking lifecycle</li>
+              <li>Payments, commissions, cancellations and amendments</li>
+              <li>Campaigns, coupons and operational reports</li>
             </ul>
-            <div class="card-tags">
-              <span>Agile/Scrum</span><span>User Stories</span><span>System Design</span><span>OTA</span>
-            </div>
-          </div>
-        </div>
+            <p class="contribution"><strong>My contribution:</strong> Requirement analysis, feature planning, functional specifications, workflow and database planning, and coordination with design, development and QA through validation.</p>
+            <p class="tags"><span>Product planning</span><span>Booking flows</span><span>Finance logic</span><span>Reports</span></p>
+          </article>
 
-        <div class="timeline-item" data-index="1">
-          <div class="timeline-marker">
-            <div class="marker-dot"></div>
-            <div class="marker-line"></div>
-          </div>
-          <div class="timeline-card">
-            <div class="card-header">
-              <div>
-                <h3>Business Analyst Intern</h3>
-                <p class="company">Ageis Software Pvt Ltd · Lalitpur</p>
-              </div>
-              <span class="timeline-date">Jun 2025 – Dec 2025</span>
-            </div>
-            <ul class="card-points">
-              <li>Studied and documented existing ERP workflows and module interactions.</li>
-              <li>Analyzed interconnections among reservation, inventory, billing, and reporting modules.</li>
-              <li>Conducted requirement gathering for new ERP feature enhancements.</li>
-              <li>Collaborated with QA and development teams for validation and testing.</li>
+          <article class="card">
+            <h3>Hospitality ERP / HMS</h3>
+            <p class="card-intro">Enterprise hotel management workflows across Front Office, billing, finance and operational reporting.</p>
+            <span class="card-label">Areas analysed</span>
+            <ul class="detail-list">
+              <li>Reservation, registration and inventory workflows</li>
+              <li>Billing, payments, commissions and settlement logic</li>
+              <li>Finance/accounts processes and transaction handling</li>
+              <li>Report filters, grouping, calculations and output structure</li>
             </ul>
-            <div class="card-tags">
-              <span>ERP</span><span>Requirements Gathering</span><span>UAT</span><span>Documentation</span>
-            </div>
-          </div>
-        </div>
+            <p class="contribution"><strong>My contribution:</strong> Existing-process analysis, enhancement requirements, workflow and database documentation, report planning, and collaboration with development and QA teams.</p>
+            <p class="tags"><span>ERP workflows</span><span>Finance &amp; accounts</span><span>Transactions</span><span>Reporting</span></p>
+          </article>
 
-        <div class="timeline-item" data-index="2">
-          <div class="timeline-marker">
-            <div class="marker-dot"></div>
-          </div>
-          <div class="timeline-card">
-            <div class="card-header">
-              <div>
-                <h3>UI/UX Intern</h3>
-                <p class="company">Aide Ascent Pvt Ltd · Kathmandu</p>
-              </div>
-              <span class="timeline-date">Aug 2024 – Nov 2024</span>
-            </div>
-            <ul class="card-points">
-              <li>Designed responsive wireframes and mockups using Figma based on user research and team feedback.</li>
-              <li>Worked on frontend development tasks and created responsive web pages.</li>
-              <li>Collaborated with frontend developers for implementation and iteration.</li>
+          <article class="card">
+            <h3>CRM &amp; Loyalty</h3>
+            <p class="card-intro">Membership, guest profile, points and rewards processes connecting HMS with CRM and partner systems.</p>
+            <span class="card-label">Areas analysed</span>
+            <ul class="detail-list">
+              <li>Membership setup, profile import and member lifecycle</li>
+              <li>Guest history, points calculation and rewards allocation</li>
+              <li>HMS–CRM synchronisation and Kafka event flows</li>
+              <li>API request/response behaviour and integration dependencies</li>
             </ul>
-            <div class="card-tags">
-              <span>Figma</span><span>Wireframing</span><span>UI/UX</span><span>Frontend</span>
-            </div>
-          </div>
+            <p class="contribution"><strong>My contribution:</strong> Integration and API documentation, field and workflow analysis, configuration guidance, Postman validation and coordination of integration testing.</p>
+            <p class="tags"><span>Membership</span><span>API documentation</span><span>Kafka</span><span>Postman</span></p>
+          </article>
         </div>
+      </div>
+    </section>
 
+    <section class="section" id="approach">
+      <div class="wrap">
+        <h2 class="h"><span class="g dia"></span>How I approach a feature</h2>
+        <p class="section-lead">I aim to make requirements clear enough for teams to discuss, design, build and test without losing the original business intent.</p>
+        <ol class="path">
+          <li><span class="g circle"></span><small>01 · Understand</small><h3>Discover</h3><p>Understand the problem, users, existing process and expected outcome.</p></li>
+          <li><span class="g box"></span><small>02 · Analyse</small><h3>Break it down</h3><p>Identify scope, rules, validations, edge cases and dependencies.</p></li>
+          <li><span class="g dia"></span><small>03 · Model</small><h3>Map the logic</h3><p>Prepare process flows, data relationships and interface behaviour.</p></li>
+          <li><span class="g box"></span><small>04 · Document</small><h3>Specify</h3><p>Write functional requirements, user stories and API/integration notes.</p></li>
+          <li><span class="g circle"></span><small>05 · Validate</small><h3>Verify</h3><p>Walk through requirements, support testing and review expected outcomes.</p></li>
+        </ol>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SKILLS -->
-  <section class="skills section-pad" id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">03 — Skills</span>
-        <h2 class="section-title">Core Competencies</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h3 class="skill-group-title">
-            <span class="skill-icon">🧠</span> Business Analysis
-          </h3>
-          <div class="skill-pills">
-            <span class="pill">Requirements Gathering</span>
-            <span class="pill">Stakeholder Communication</span>
-            <span class="pill">Workflow & Process Modeling</span>
-            <span class="pill">Technical Documentation</span>
-            <span class="pill">User Acceptance Testing</span>
-            <span class="pill">System Planning & DB Design</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 class="skill-group-title">
-            <span class="skill-icon">🛠️</span> Technical Skills
-          </h3>
-          <div class="skill-pills">
-            <span class="pill">Data Analysis</span>
-            <span class="pill">Microsoft Excel</span>
-            <span class="pill">Report Writing</span>
-            <span class="pill">Programming</span>
-            <span class="pill">UI/UX Design</span>
-            <span class="pill">Figma</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 class="skill-group-title">
-            <span class="skill-icon">🤝</span> Soft Skills
-          </h3>
-          <div class="skill-pills">
-            <span class="pill">Cross-Functional Collaboration</span>
-            <span class="pill">Research & Problem Solving</span>
-            <span class="pill">Detail-Oriented Analysis</span>
-            <span class="pill">Quick Learner</span>
-            <span class="pill">Analytical Thinking</span>
-            <span class="pill">Attention to Detail</span>
-          </div>
+    <section class="section tint" id="work-areas">
+      <div class="wrap">
+        <h2 class="h"><span class="g box"></span>Functional Areas</h2>
+        <p class="section-lead">My experience covers different layers of business applications, rather than only individual screens or isolated features.</p>
+        <div class="grid3">
+          <article class="work-area"><h3>Setup &amp; Configuration</h3><p>Master data, roles and permissions, property settings, membership configurations, product rules and system parameters.</p></article>
+          <article class="work-area"><h3>Transactions &amp; Workflows</h3><p>Reservations, bookings, billing, payments, commissions, cancellations, amendments, settlements and loyalty point flows.</p></article>
+          <article class="work-area"><h3>Reports &amp; Analysis</h3><p>Report requirements, filters, date grouping, summaries, detailed views, calculations, sorting and data presentation.</p></article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROJECTS -->
-  <section class="projects section-pad dark-section" id="projects">
-    <div class="container">
-      <div class="section-header light">
-        <span class="section-tag">04 — Projects</span>
-        <h2 class="section-title">Featured Work</h2>
+    <section class="section" id="journey">
+      <div class="wrap">
+        <h2 class="h"><span class="g dia"></span>Professional Journey</h2>
+        <ol class="journey-path">
+          <li><span class="g circle"></span><small>Aug 2024 – Nov 2024</small><h3>UI/UX Intern</h3><p><strong>Aide Ascent Pvt. Ltd.</strong></p><p>Worked on responsive web layouts, Figma wireframes and mockups, and collaborated with frontend developers.</p></li>
+          <li><span class="g circle"></span><small>Jun 2025 – Dec 2025</small><h3>Business Analyst Intern</h3><p><strong>Aegis Software Pvt. Ltd.</strong></p><p>Studied existing ERP workflows, analysed module interactions, gathered enhancement requirements and supported testing.</p></li>
+          <li class="now"><span class="g circle"></span><small>Dec 2025 – Present</small><h3>Associate Business Analyst</h3><p><strong>Aegis Software Pvt. Ltd.</strong></p><p>Contribute to OTA product planning, requirements, system workflows, database/API documentation, integrations and UAT.</p></li>
+        </ol>
       </div>
-      <div class="projects-grid">
-        <div class="project-card" data-index="0">
-          <div class="project-number">01</div>
-          <div class="project-content">
-            <h3>OpenBoard</h3>
-            <p class="project-subtitle">Verified College Review Platform</p>
-            <p class="project-desc">
-              Researched the higher education domain in Nepal and developed OpenBoard as a final year project — a platform for exploring colleges, posting reviews, and accessing academic resources.
-            </p>
-            <div class="project-tags">
-              <span>Research</span><span>Platform Design</span><span>Final Year Project</span><span>Nepal EdTech</span>
-            </div>
-          </div>
-          <div class="project-deco"></div>
-        </div>
-        <div class="project-card" data-index="1">
-          <div class="project-number">02</div>
-          <div class="project-content">
-            <h3>Capital Bikeshare</h3>
-            <p class="project-subtitle">Bike Rental Demand Prediction</p>
-            <p class="project-desc">
-              Researched the bike-sharing problem domain, collected and preprocessed relevant data, and developed a prediction model to forecast rental demand and support sustainable transport planning.
-            </p>
-            <div class="project-tags">
-              <span>Data Analysis</span><span>Prediction Model</span><span>Sustainable Transport</span><span>ML</span>
-            </div>
-          </div>
-          <div class="project-deco"></div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EDUCATION -->
-  <section class="education section-pad" id="education">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">05 — Education</span>
-        <h2 class="section-title">Academic Background</h2>
-      </div>
-      <div class="edu-grid">
-        <div class="edu-card">
-          <div class="edu-year">2022–2025</div>
-          <div class="edu-info">
-            <h3>BSc (Hons) Computing</h3>
-            <p>London Metropolitan University</p>
-            <p class="edu-sub">Islington College, Kamalpokhari, Kathmandu</p>
-          </div>
-        </div>
-        <div class="edu-card">
-          <div class="edu-year">2019–2021</div>
-          <div class="edu-info">
-            <h3>Higher Secondary (SLC/NEB)</h3>
-            <p>Liverpool International College</p>
-            <p class="edu-sub">New Baneshwor, Kathmandu</p>
-          </div>
-        </div>
-        <div class="edu-card">
-          <div class="edu-year">2007–2010</div>
-          <div class="edu-info">
-            <h3>Primary School (SEE/NEB)</h3>
-            <p>Sant Nirankari Adarsh Vidya Mandir</p>
-            <p class="edu-sub">Tikapur, Kailali</p>
-          </div>
+    <section class="section tint" id="toolkit">
+      <div class="wrap">
+        <h2 class="h"><span class="g box"></span>Toolkit &amp; Skills</h2>
+        <p class="section-lead">Tools and methods I use to analyse requirements, communicate system behaviour and support product delivery.</p>
+        <div class="grid3 kit">
+          <div class="tile"><h3>Business Analysis</h3><p>Requirement gathering, scope analysis, gap analysis, business rules, user stories and acceptance criteria.</p><p class="chips"><span>Requirements</span><span>Feature Specs</span><span>Agile</span></p></div>
+          <div class="tile"><h3>Documentation &amp; Modelling</h3><p>Structured specifications, process flows, system interactions and integration documentation.</p><p class="chips"><span>SRS</span><span>Functional Requirements</span><span>Flowcharts</span><span>UML</span><span>API Docs</span></p></div>
+          <div class="tile"><h3>UI/UX &amp; Prototyping</h3><p>Translating user needs into page structures, interface layouts and workflow-aware designs.</p><p class="chips"><span>Figma</span><span>Wireframes</span><span>Mockups</span><span>UI/UX</span></p></div>
+          <div class="tile"><h3>Database &amp; Data</h3><p>Understanding data structures, relationships, field mapping and report requirements.</p><p class="chips"><span>SQL</span><span>Database Design</span><span>Data Analysis</span><span>Excel</span></p></div>
+          <div class="tile"><h3>APIs &amp; Integration</h3><p>Working with API documentation, request/response validation and event-based integration flows.</p><p class="chips"><span>Postman</span><span>REST APIs</span><span>JSON</span><span>Kafka</span></p></div>
+          <div class="tile"><h3>Testing &amp; Delivery</h3><p>Supporting feature walkthroughs, functional validation, issue clarification and release coordination.</p><p class="chips"><span>UAT</span><span>Functional Testing</span><span>QA Coordination</span><span>Sprint Planning</span></p></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section class="contact section-pad dark-section" id="contact">
-    <div class="container">
-      <div class="section-header light">
-        <span class="section-tag">06 — Contact</span>
-        <h2 class="section-title">Let's Connect</h2>
-      </div>
-      <div class="contact-content">
-        <p class="contact-desc">
-          Open to full-time roles, freelance projects, and collaborative opportunities in Finance, Healthcare, Hospitality, or SaaS.
-        </p>
-        <div class="contact-links">
-          <a href="mailto:imyuvi022@gmail.com" class="contact-item">
-            <span class="contact-icon">✉️</span>
-            <div>
-              <p class="contact-label">Email</p>
-              <p class="contact-val">yuv.networks@gmail.com</p>
-            </div>
-          </a>
-          <a href="tel:+9779745401044" class="contact-item">
-            <span class="contact-icon">📞</span>
-            <div>
-              <p class="contact-label">Phone</p>
-              <p class="contact-val">+977 9745401044</p>
-            </div>
-          </a>
-          <a href="https://www.linkedin.com/in/yuv-raj-bhattarai" target="_blank" rel="noopener" class="contact-item">
-            <span class="contact-icon">💼</span>
-            <div>
-              <p class="contact-label">LinkedIn</p>
-              <p class="contact-val">View Profile →</p>
-            </div>
-          </a>
+    <section class="section" id="education">
+      <div class="wrap">
+        <h2 class="h"><span class="g dia"></span>Education &amp; Direction</h2>
+        <div class="grid3">
+          <div class="tile"><small>2022 – 2025</small><h3>BSc (Hons) Computing</h3><p>London Metropolitan University<br />Islington College, Kathmandu</p></div>
+          <div class="tile"><small>2019 – 2021</small><h3>NEB</h3><p>Liverpool International College, Kathmandu</p></div>
+          <div class="tile next"><small>Future learning interest</small><h3>MBA in Finance</h3><p>Interested in building deeper knowledge of finance, accounting and fintech products.</p></div>
         </div>
-        <a href="mailto:yuv.networks@gmail.com" class="btn-primary large">Send Me a Message</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p class="footer-name">Yuv Raj Bhattarai</p>
-      <p class="footer-copy">© 2025 — Business Analyst · Balkot, Bhaktapur, Nepal</p>
-    </div>
-  </footer>
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2 class="h"><span class="g circle"></span>Let's talk</h2>
+        <p class="sub">Open to opportunities in Business Analysis, product development and fintech, where business needs meet thoughtful system design.</p>
+        <ul class="clist">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:yuv.networks@gmail.com">yuv.networks@gmail.com</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="tel:+9779745401044">+977 9745401044</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><a href="https://yuvrb.com.np" target="_blank" rel="noopener noreferrer">yuvrb.com.np</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a2.5 2.5 0 0 1 5 0v3"/></svg><a href="https://www.linkedin.com/in/yuv-raj-bhattarai" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+        <a href="mailto:yuv.networks@gmail.com" class="btn btn-solid">Send an email</a>
+      </div>
+    </section>
+  </main>
 
-  <script src="script.js"></script>
+  <footer class="foot"><div class="wrap"><span>Yuv Raj Bhattarai</span><span>© <span id="year">2026</span></span></div></footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
